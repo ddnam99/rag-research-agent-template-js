@@ -20,7 +20,7 @@
     "@elastic/elasticsearch": "^8.15.0",
     "@langchain/anthropic": "^0.3.1",
     "@langchain/cohere": "^0.3.0",
-    "@langchain/community": "^0.3.1",
+    "@langchain/community": "^1.1.14",
     "@langchain/core": "^0.3.3",
     "@langchain/langgraph": "^0.2.20",
     "@langchain/mongodb": "^0.1.0",
